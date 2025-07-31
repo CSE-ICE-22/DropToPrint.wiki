@@ -23,12 +23,12 @@ Communication Protocol (SPI Mode):
 
 The microcontroller (ESP32) acts as the SPI master.
 
-It sends commands and reads/writes data blocks (typically 512 bytes) over the SPI bus (MOSI, MISO, SCK, CS).
+It sends commands and reads/writes data blocks (typically 512 bytes) over the SPI bus (MOSI, MISO, SCK, CS).<html>
+
 
 ## Serial Communication
 <img width="300" height="300" alt="Ender_3_V3_SE_img6" src="https://github.com/user-attachments/assets/d029ddc4-9d26-4f39-b9d9-3f7ccdffd612" />
 <img width="300" height="300" alt="Ender_3_V3_SE_img6" src="https://github.com/user-attachments/assets/3c8747a2-9d19-47ba-9412-6a6bfe2b858a" />
-
 
 
 ### Actions with printer
