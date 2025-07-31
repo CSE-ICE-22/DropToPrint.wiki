@@ -55,5 +55,14 @@ Command Loss: If the printer's buffer is full, it may ignore or misinterpret com
 
 Print Failure: Skipped steps or misprints.
 
+### Command Flow (Handshake Mechanism)
+
+    [PC/ESP32]  -->  G1 X10 Y10 F3000   -->  [Printer]
+    [Printer]   -->          ok          -->  [PC/ESP32]
+
+
+
+
+
 ## Architecture
 ![Untitled](https://github.com/user-attachments/assets/0078db0c-b68e-4650-90fd-0224516cabc6)
