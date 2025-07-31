@@ -64,4 +64,13 @@ Print Failure: Skipped steps or misprints.
 
 
 ## Architecture
+
+## Hardware
 ![Untitled](https://github.com/user-attachments/assets/0078db0c-b68e-4650-90fd-0224516cabc6)
+
+## Software
+![Software architecture'](https://github.com/user-attachments/assets/bfe06581-c613-4bfb-9530-dc20362de610)
+
+
+
+
