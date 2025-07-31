@@ -5,6 +5,8 @@ A lot of the entry-level 3d printers lack WiFi feature. With this device, I'm tr
 
 ## Let's see how the SD card works
 ![Sin-t-tulo-1](https://github.com/user-attachments/assets/14216d82-946e-4532-9c8d-70bac2dd47cf)
+
+
 Storage Type:
 SD cards use NAND flash memory to store data, which retains information even without power.
 
