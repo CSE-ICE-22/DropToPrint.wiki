@@ -82,8 +82,6 @@ Then I cheked for the SD card slot, it has a 3.3V power line connected. But its 
 
 I was lazy to disassemble the printer so I used this method to tap in to 3V3 and ground lines of the SD card slot. 
 
-<img width="500" height="500" alt="Ender_3_V3_SE_img6" src="https://github.com/user-attachments/assets/a48a340c-9457-48b3-8405-4023f25c6cfa" />
-
 It gives 3.3V, 
 
 
